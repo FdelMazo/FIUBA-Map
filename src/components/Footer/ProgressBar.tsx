@@ -29,7 +29,7 @@ const ProgressBar = () => {
   const { creditos, toggleCheckbox } = React.useContext(GraphContext);
 
   return (
-    <Grid flexGrow={1} templateColumns="repeat(10, 1fr)">
+    <Grid flex={1} minW={0} mx={2} templateColumns="repeat(10, 1fr)">
       {creditos.map((c) => (
         <GridItem colSpan={c.proportion} key={c.nombre}>
           <Popover placement="top" trigger="hover">
@@ -69,6 +69,9 @@ const ProgressBar = () => {
                       colorScheme={"whiteAlpha"}
                       variant="subtle"
                       alignSelf="center"
+                      minW={0}
+                      overflow="hidden"
+                      textOverflow="ellipsis"
                     >
                       {c.nombrecorto}
                     </Badge>

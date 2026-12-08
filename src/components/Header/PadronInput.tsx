@@ -67,7 +67,7 @@ const PadronInput = () => {
           }}
           borderRadius={"md"}
           size="sm"
-          w="20ch"
+          w={{ base: "14ch", md: "20ch" }}
           minW="8ch"
           flexShrink={1}
           borderColor="white"

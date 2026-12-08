@@ -15,6 +15,7 @@ const Footer = () => {
     <Collapse in={logged} unmountOnExit position="relative">
       <Flex
         alignItems="center"
+        px={2}
         bg={useColorModeValue("headerbg", "headerbgdark")}
         key={user.carrera.id}
       >

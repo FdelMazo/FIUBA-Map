@@ -41,7 +41,7 @@ const Promedio = () => {
     <Popover placement="top" trigger="hover">
       <LightMode>
         <PopoverTrigger>
-          <Box w="12ch">
+          <Box flexShrink={0} whiteSpace="nowrap">
             <Stat p="0.4em" color="white" size="sm" textAlign="right">
               <StatLabel>Promedio</StatLabel>
               <StatNumber>{promedio.promedio}</StatNumber>

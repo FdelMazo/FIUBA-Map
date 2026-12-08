@@ -125,7 +125,6 @@ const MateriaStatus = () => {
       <Flex direction="column" align="flex-start" minW={0} gap={1}>
         <Text
           noOfLines={1}
-          maxWidth={{ base: "30ch", md: "50ch" }}
           fontSize="sm"
           color="white"
           title={fullTitle}

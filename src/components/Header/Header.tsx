@@ -27,12 +27,16 @@ const Header = () => {
     <Box bg={useColorModeValue("headerbg", "headerbgdark")} flexShrink={0}>
       {displayedNode ? (
         <ScaleFade in initialScale={0.9}>
-          <Flex {...FlexProps} flexWrap="nowrap">
+          <Flex
+            {...FlexProps}
+            direction={{ base: "column", md: "row" }}
+            align={{ base: "stretch", md: "center" }}
+          >
             <MateriaDisplay />
           </Flex>
         </ScaleFade>
       ) : (
-        <Flex {...FlexProps} flexWrap="nowrap">
+        <Flex {...FlexProps} flexWrap="wrap">
           {logged ? <UserMenu /> : <PadronInput />}
           <DropdownCarreras />
         </Flex>

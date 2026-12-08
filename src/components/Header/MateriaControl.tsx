@@ -25,7 +25,6 @@ const ControlProps = {
   height: "fit-content",
   borderRadius: "md",
   border: "2px solid white",
-  mx: { base: 1, md: 3 },
 };
 
 const TooltipProps = {
@@ -40,6 +39,7 @@ const ButtonProps = {
   borderRadius: "0",
   variant: "link",
   fontSize: "larger",
+  minW: { base: 7, md: 10 },
 };
 
 const NumberInputProps = {
@@ -71,14 +71,20 @@ const MateriaControl = () => {
   );
 
   return displayedNode && logged && node?.id !== "CBC" ? (
-    <Flex alignItems="center" height="fit-content" flexShrink={0}>
+    <Flex
+      alignItems="center"
+      height="fit-content"
+      flexWrap="wrap"
+      gap={{ base: 2, md: 3 }}
+      ml={{ base: 0, md: 3 }}
+    >
       <Flex {...ControlProps} alignItems="center" p={{ base: 0.5, md: 1 }}>
         {node && node.nota > 0 ? (
           <>
             <Tooltip closeOnClick hasArrow label="Nota">
               <NumberInput
                 borderColor="transparent"
-                width="8ch"
+                width={{ base: "7ch", md: "8ch" }}
                 inputMode="numeric"
                 onChange={(_, nota) => {
                   aprobar(displayedNode, nota);
@@ -91,7 +97,10 @@ const MateriaControl = () => {
                   ev.target.blur();
                 }}
               >
-                <NumberInputField {...NumberInputProps} />
+                <NumberInputField
+                  {...NumberInputProps}
+                  pl={{ base: 2, md: 4 }}
+                />
                 <NumberInputStepper height="100%" my={0}>
                   <NumberIncrementStepper
                     {...NumberStepperProps}
@@ -197,20 +206,20 @@ const MateriaControl = () => {
                 >
                   <NumberDecrementStepper
                     {...NumberStepperProps}
-                    mx={2}
+                    mx={{ base: 1, md: 2 }}
                     color="white"
                     _hover={{ color: "habilitadas.500" }}
                     children={<ArrowBackIcon boxSize={4} />}
                   />
                   <NumberInputField
                     textAlign="center"
-                    width="8ch"
+                    width={{ base: "7ch", md: "8ch" }}
                     p={0}
                     {...NumberInputProps}
                   />
                   <NumberIncrementStepper
                     {...NumberStepperProps}
-                    mx={2}
+                    mx={{ base: 1, md: 2 }}
                     color="white"
                     _hover={{ color: "habilitadas.500" }}
                     children={<ArrowForwardIcon boxSize={4} />}

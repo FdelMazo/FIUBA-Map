@@ -64,7 +64,8 @@ const UserMenu = () => {
         }
       >
         <MenuButton
-          w="20ch"
+          w={{ base: "auto", md: "20ch" }}
+          maxW="20ch"
           minW="8ch"
           flexShrink={1}
           textAlign="left"
