@@ -103,7 +103,7 @@ const Sugerencias = () => {
                             />
                           </Link>{" "}
                           y dejar de agregar funcionalidades nuevas al proyecto,
-                          los <em>bugs</em> críticos los voy a seguir
+                          los bugs críticos los voy a seguir
                           arreglando.
                         </Text>
                         <Text w="100%">
